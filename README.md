@@ -39,6 +39,10 @@ The dashboard highlights delivery risks, stock shortages, and critical orders us
 
 ![Operational Reports](docs/screenshots/Operational%20Reports.png)
 
+### Risk Alerts
+
+![Operational Risk Alerts](docs/screenshots/risk-alerts.png)
+
 ### Alert History
 
 ![Alert History](docs/screenshots/Alerts%20History.png)
