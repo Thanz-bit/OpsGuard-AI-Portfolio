@@ -12,6 +12,43 @@ The system combines rule-based risk analysis,
 AI function calling, automated monitoring,
 and operational reporting in a unified dashboard.
 
+## Application Screenshots
+
+### Operations Overview
+
+![Operations Overview](docs/screenshots/Overview.png)
+
+The dashboard highlights delivery risks, stock shortages, and critical orders using synthetic demonstration data.
+
+<details>
+<summary>View additional application screens</summary>
+
+### Order Management
+
+![Order Management](docs/screenshots/Order%20Management.png)
+
+### Inventory Management
+
+![Inventory Management](docs/screenshots/Inventory%20Management.png)
+
+### AI Operations Assistant
+
+![AI Operations Assistant](docs/screenshots/AI%20Assistent.png)
+
+### Operational Reports
+
+![Operational Reports](docs/screenshots/Operational%20Reports.png)
+
+### Alert History
+
+![Alert History](docs/screenshots/Alerts%20History.png)
+
+### Automated Monitoring Workflow
+
+![n8n Monitoring Workflow](docs/screenshots/n8n%20Workflow.png)
+
+</details>
+
 ## Problem Statement
 
 Manufacturing and logistics teams often face challenges
@@ -73,7 +110,7 @@ and workflow automation can support these processes.
 
 - SQLite-based notification records
 - Delivery status monitoring
-- Searchable status filters
+- Delivery status and risk-level filters
 - CSV export
 
 ## Technology Stack
@@ -126,13 +163,14 @@ For detailed architecture documentation, see
 
 | Risk Level | Condition |
 |---|---|
-| HIGH | Overdue order or product inventory shortage |
-| MEDIUM | Upcoming deadline or stock below minimum |
+| HIGH | Overdue order or aggregate shortage for the order's SKU |
+| MEDIUM | Due within the configured threshold or stock below minimum, unless HIGH applies |
 | LOW | No identified risk condition |
 
 Risk calculations are performed using deterministic
 Python logic. The AI assistant interprets the calculated
 results rather than independently generating risk values.
+SKU-level shortages are shared across orders for the same product and do not represent individual order allocations.
 
 ## Demonstration Dataset
 
@@ -165,7 +203,8 @@ OpsGuard-AI/
 ├── data/
 │   └── OpsGuard_AI_Demo_Dataset.xlsx
 ├── docs/
-│   └── architecture.md
+│   ├── architecture.md
+│   └── screenshots/
 ├── src/
 │   ├── app.py
 │   ├── styles.css
