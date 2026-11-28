@@ -1,0 +1,30 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local database
+data/alert_history.db*
+
+# Local automation data
+.n8n/
+
+# Logs
+*.log
+
+# Temporary files
+~$*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,301 @@
+
+/* Main layout */
+[data-testid="stMainBlockContainer"],
+.main .block-container {
+    max-width: 1600px;
+    padding-top: 3.5rem;
+    padding-bottom: 2rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+/* Typography */
+[data-testid="stMain"] h1 {
+    font-size: 2rem;
+    font-weight: 650;
+    letter-spacing: -0.7px;
+    color: #111827;
+}
+
+[data-testid="stMain"] h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+}
+
+[data-testid="stMain"] h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    border-right: 1px solid #334155;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 1.35rem;
+    letter-spacing: -0.4px;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    border-radius: 6px;
+    font-weight: 500;
+    min-height: 40px;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Dividers */
+hr {
+    border-color: #E2E8F0;
+    margin: 1.25rem 0;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"],
+    .main .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+
+/* Sidebar navigation */
+[data-testid="stSidebar"] .stButton button {
+    justify-content: flex-start;
+    text-align: left;
+    border-radius: 5px;
+    min-height: 40px;
+    padding: 8px 14px;
+    box-shadow: none;
+}
+
+[data-testid="stSidebar"] button[kind="secondary"] {
+    background: transparent;
+    border-color: transparent;
+    color: #CBD5E1;
+}
+
+[data-testid="stSidebar"] button[kind="secondary"]:hover {
+    background-color: #1E293B;
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] button[kind="primary"] {
+    background: #26364F;
+    border-color: #26364F;
+    color: #FFFFFF;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+}
+
+/* Content panels */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 6px;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 3rem;
+}
+
+
+/* Compact sidebar navigation */
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 0.45rem;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    justify-content: flex-start !important;
+    text-align: left !important;
+    min-height: 38px;
+    padding: 8px 12px;
+}
+
+[data-testid="stSidebar"] .stButton button div {
+    text-align: left !important;
+}
+
+[data-testid="stSidebar"] .stButton button
+[data-testid="stMarkdownContainer"] {
+    width: 100%;
+}
+
+[data-testid="stSidebar"] .stButton button p {
+    text-align: left !important;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Sidebar spacing */
+[data-testid="stSidebar"] hr {
+    margin: 12px 0;
+}
+
+/* Content panel */
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+}
+
+/* Compact KPI cards */
+[data-testid="stMetric"] {
+    padding: 14px 16px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.85rem;
+}
+
+
+/* AI Assistant conversation */
+[data-testid="stChatMessage"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 8px;
+}
+
+/* Chat typography */
+[data-testid="stChatMessage"] p {
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+/* Agent activity panel */
+[data-testid="stExpander"] {
+    border-radius: 6px;
+    border-color: #E2E8F0;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    border-radius: 6px;
+}
+
+/* Inline tool names */
+[data-testid="stChatMessage"] code {
+    background-color: #F1F5F9;
+    color: #334155;
+    font-size: 12px;
+}
+
+
+/* Brand identity */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+}
+
+.brand-symbol {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: #2563EB;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-name {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 650;
+    letter-spacing: -0.4px;
+}
+
+.brand-subtitle {
+    color: #94A3B8;
+    font-size: 11px;
+}
+
+/* Sidebar alignment */
+[data-testid="stSidebar"] .stButton button {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    text-align: left !important;
+    gap: 10px;
+    min-height: 40px;
+    border-radius: 4px;
+    padding: 8px 12px;
+    box-shadow: none;
+}
+
+[data-testid="stSidebar"] .stButton button > div {
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+[data-testid="stSidebar"] .stButton button p {
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left !important;
+}
+
+/* Active navigation */
+[data-testid="stSidebar"] button[kind="primary"],
+[data-testid="stSidebar"] button[data-testid="stBaseButton-primary"] {
+    background: #26364F;
+    border: 1px solid transparent;
+    border-left: 3px solid #60A5FA;
+    color: #FFFFFF;
+}
+
+/* Refined headings */
+[data-testid="stMain"] h1 {
+    font-size: 28px;
+    font-weight: 650;
+    letter-spacing: -0.6px;
+}
+
+[data-testid="stMain"] h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+[data-testid="stMain"] h3 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Consistent KPI typography */
+[data-testid="stMetricValue"] {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+/* Accessible keyboard focus */
+button:focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+}
+
