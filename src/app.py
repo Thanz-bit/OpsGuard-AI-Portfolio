@@ -1209,7 +1209,11 @@ elif page == "Risk Alerts":
         with info_col:
 
             st.caption("Recipient")
-            st.write(recipient or "Not configured")
+            st.write(
+                "Configured recipient"
+                if recipient
+                else "Not configured"
+            )
 
             st.caption("Attachment")
             st.write("OpsGuard_Operational_Report.pdf")
